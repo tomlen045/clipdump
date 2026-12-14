@@ -1,0 +1,20 @@
+{
+  "tool": "clipdump",
+  "version": "1.0.0",
+  "generated_at": "2026-12-14T11:12:05Z",
+  "fixture_note": true,
+  "sources": {
+    "info_ok": true,
+    "jxa_ok": false,
+    "jxa_reason": "fixture",
+    "log_window_hours": 24,
+    "fixture": true
+  },
+  "clipboard": {
+    "empty": false,
+    "flavors": [
+      "utf8",
+      "ut16",
+      "string",
+      "Unicode text"
+    ],

@@ -1,0 +1,8 @@
+  PASS guard: stdlib-only imports
+  PASS guard: run_cmd safe
+  PASS guard: no clipboard write calls
+  PASS guard: no image/pil api
+  PASS guard: no home path leak
+  PASS runtime: scan ok
+  PASS runtime: changeCount int
+selftest: 64/64 passed
