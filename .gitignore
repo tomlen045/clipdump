@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# clipdump 扫描导出物（基线含本机行为画像，勿入库）
+baseline.json
+summary.txt
+clipdump_out/
+selftest_tmp_*/
+
+# 编辑器
+.vscode/
+.idea/
